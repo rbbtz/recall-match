@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recall Match</title>
+<meta name="description" content="Checks a hospital stockroom against FDA device recalls, lot by lot.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23d8b688'/%3E%3Cpath d='M16 3l8 7v18H8V10z' fill='%23c8102e'/%3E%3Ccircle cx='16' cy='11' r='2.5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=B612:wght@400;700&display=swap">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<header>
+  <p class="name">Recall Match</p>
+  <h1 id="headline">Reading the recalls.</h1>
+  <p id="sub"></p>
+  <ul class="key" id="key"></ul>
+</header>
+<main>
+  <div id="shelves"></div>
+  <section class="list">
+    <h2>Pull list</h2>
+    <div>
+      <p id="listsay"></p>
+      <table id="pull"></table>
+      <p class="acts"><button type="button" id="save">Download the list</button> <button type="button" class="plain" id="older">Look at older recalls too</button></p>
+      <p id="said" role="status"></p>
+      <p class="small">The page holds every device recall FDA lists as ongoing since January 2026. The second button asks FDA about the rest. It sends only the product numbers.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Check your own shelves</h2>
+    <div>
+      <p>Choose a CSV with a column for the UDI, GTIN or catalog number, and one for the lot. Or scan boxes into the field below, one line each. The file stays in your browser.</p>
+      <p class="acts"><input type="file" id="file" accept=".csv,.tsv,.txt" aria-label="Stock list"></p>
+      <label for="scan">Scanned barcodes</label>
+      <textarea id="scan" rows="4" spellcheck="false" placeholder="(01)08719189137118(17)280224(10)QCAB6AN505"></textarea>
+      <p class="acts"><button type="button" id="go">Check these boxes</button> <button type="button" class="plain" id="reset" hidden>Go back to the sample</button></p>
+      <p id="error" role="alert"></p>
+    </div>
+  </section>
+  <section>
+    <h2>How it decides</h2>
+    <div><p>It finds recalls that name the product, then looks for the lot inside the part of the recall about that product. It understands ranges such as “lots 3776356 through 4320785” and recalls that cover every lot. If it cannot read a recall well enough to rule a box out, it says to check. It never treats an unread recall as clear.</p></div>
+  </section>
+  <footer>
+    <p id="source"></p>
+    <p>The hospital and its stock are invented. The recalls and recalled product numbers are real. A match is a reason to stop and check, not medical or regulatory advice. FDA says its data may be incomplete and should not be the only basis for decisions about care.</p>
+    <p>An independent portfolio project by <a href="https://github.com/rbbtz">Rob Betz</a>.</p>
+  </footer>
+</main>
+<script src="data/recalls-1.js"></script>
+<script src="data/recalls-2.js"></script>
+<script src="data/sample.js"></script>
+<script src="src/match.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
