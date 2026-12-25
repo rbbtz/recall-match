@@ -20,7 +20,7 @@ h2 { font-size: 21px; line-height: 1.2; letter-spacing: -.02em; } h3 { font-size
 .box::after { content: ""; position: absolute; left: -8px; right: -8px; top: calc(100% + 1px); }
 .board { margin-bottom: 4px; }
 .box { position: relative; width: 124px; height: 128px; padding: 9px; border: 0; background: linear-gradient(90deg, transparent 47%, #fbf7e4 47% 53%, transparent 53%) 0 0 / 100% 12px no-repeat, var(--card); border-bottom: 1px solid var(--edge); text-align: left; }
-.box span { display: flex; flex-direction: column; background: #fff; height: 100%; padding: 7px 8px 6px; margin-top: 3px; font-size: 12.5px; line-height: 1.25; height: 104px; }
+.box span { display: flex; flex-direction: column; background: #fff; height: 100%; padding: 7px 8px 6px; margin-top: 3px; font-size: 13px; line-height: 1.25; height: 104px; }
 .box b { font-weight: 700; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; } .box svg { width: 78%; height: 15px; margin-top: auto; fill: var(--ink); } .box small { font-size: 11.5px; margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .box.none, .box.clear, .box.blind { height: 116px; } .box.none { background-color: #fbf7e4; } .box.none span, .box.clear span, .box.blind span { height: 94px; }
 .box em { position: absolute; right: 8px; top: -33px; z-index: 1; font-style: normal; font-weight: 700; font-size: 14px; line-height: 1; padding: 21px 9px 10px; clip-path: polygon(50% 0, 100% 12px, 100% 100%, 0 100%, 0 12px); background: radial-gradient(circle at 50% 12px, #fff 0 3.5px, transparent 4px), var(--red); color: #fff; }
