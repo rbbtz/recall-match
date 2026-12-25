@@ -4,7 +4,7 @@
 
 **[Open the live demo](https://rbbtz.github.io/recall-match/)**
 
-![Cardboard boxes on steel shelves, six with red pull tags and three with yellow check tags](docs/screenshot.png)
+![Boxes on steel shelves, six with rust pull tags and three with coral check tags](docs/screenshot.png)
 
 The hospital and its stock are invented. The recalls, product numbers and recalled lots are real FDA records.
 
@@ -48,6 +48,8 @@ Those pairs come from the same records the rules were written against. It shows 
 ## Why it looks this way
 
 The page is a stockroom. Every product is a box on the shelf where it sits, and a tag hangs from the ones that need action. The person using it is about to walk to those shelves. The typeface is B612, which Airbus commissioned for cockpit screens.
+
+The colors come from one set in _A Dictionary of Color Combinations_, which Sanzo Wada began in the 1930s. Every project of mine uses the same set.
 
 ## Limits
 
